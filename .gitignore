@@ -72,3 +72,9 @@ processes.json*
 # Other
 *.pyc
 __pycache__/
+
+# Secrets
+.env
+.env.*
+*.env
+servers.env
