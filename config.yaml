@@ -1,0 +1,38 @@
+model:
+  default: qwen3.6-35b-uncensored
+  provider: custom
+  base_url: http://192.168.0.123:8000/v1
+  context_length: 262144
+  api_key: ''
+dashboard:
+  basic_auth:
+    username: admin
+    password_hash: scrypt$16384$8$1$nLCEKsenf3+vf9MBEaao6g==$gQSD9TatVlw9nGiwxIfwSCysjaY1FpBCW231gc1KIK8=
+telemetry:
+  shared_metrics:
+    enabled: false
+    send: false
+    offer_version: 2
+gateway:
+  service_install_choice: install
+_config_version: 54
+wake_word:
+  enabled: true
+  provider: sherpa
+  phrase: jarvis
+  sensitivity: 0.6
+  input_device: 3
+voice:
+  auto_tts: true
+  auto_tts_mode: all
+stt:
+  enabled: true
+  provider: local
+  local:
+    model: base
+streaming:
+  buffer_threshold: 4
+  edit_interval: 0.15
+agent:
+  reasoning_effort: none
+  disabled_toolsets: [web, memory, kanban, skills, subagents, delegate, python, bash, terminal, file_read, file_write, browser, image_gen, video_gen, tts, stt, calendar, email, notes, contacts, tasks, music, recipes, shopping, travel, fitness, health, finance, news, sports, weather, translation, social_media, coding, debug, deploy, docker, git, k8s, infra, monitoring, logging, security, testing, docs, api, database, ml, ai, data_science, analytics, reporting, visualization, automation, scheduler, cron, webhook, integration, plugin, extension, theme, config, setup, install, update, upgrade, backup, restore, migrate, export, import, convert, transform, parse, extract, scrape, crawl, index, search, filter, sort, aggregate, summarize, translate, transcribe, recognize, detect, classify, generate, create, edit, modify, delete, manage, control, operate, administer, configure, provision, orchestrate, monitor, observe, track, trace, log, audit, verify, validate, check, test, review, approve, reject, notify, alert, warn, inform, report, communicate, interact, respond, reply, answer, query, ask, request, command, instruction, directive, order, suggestion, recommendation, proposal, plan, strategy, tactic, approach, method, technique, procedure, process, workflow, pipeline, sequence, chain, flow, graph, tree, network, system, platform, framework, library, package, module, component, service, application, program, software, tool, utility, helper, function, method, routine, subroutine, procedure, algorithm, formula, equation, calculation, computation, analysis, evaluation, assessment, estimation, prediction, forecast, projection, simulation, model, prototype, demo, example, sample, template, pattern, design, architecture, structure, layout, format, style, theme, appearance, look, feel, touch, interaction, experience, usability, accessibility, compatibility, performance, speed, latency, throughput, bandwidth, capacity, storage, memory, cpu, gpu, tpu, npu, accelerator, hardware, device, sensor, actuator, controller, processor, chip, board, server, cluster, farm, pool, grid, mesh, cloud, edge, fog, local, remote, distributed, centralized, decentralized, peer, node, client, agent, bot, assistant, companion, helper, advisor, consultant, expert, specialist, professional, expert, authority, source, reference, guide, manual, handbook, tutorial, lesson, course, class, workshop, seminar, conference, meeting, event, gathering, assembly, convention, expo, show, fair, festival, celebration, party, party, gathering, reunion, get-together, meetup, social, network, community, group, team, crew, squad, gang, band, club, society, association, organization, institution, establishment, foundation, institute, center, hub, lab, studio, workshop, factory, plant, mill, works, shop, store, market, bazaar, exchange, trade, commerce, business, company, corporation, enterprise, venture, project, initiative, program, scheme, plan, blueprint, roadmap, roadmap, strategy, vision, mission, goal, objective, target, aim, purpose, intent, intention, motive, reason, cause, basis, ground, foundation, principle, rule, law, regulation, policy, standard, requirement, specification, criterion, metric, measure, indicator, signal, sign, symptom, evidence, proof, demonstration, illustration, example, instance, case, situation, condition, state, status, position, location, place, spot, site, venue, address, coordinate, latitude, longitude, altitude, elevation, height, depth, width, length, size, dimension, scale, proportion, ratio, percentage, fraction, decimal, number, figure, digit, value, amount, quantity, volume, mass, weight, density, pressure, temperature, heat, cold, warmth, coolness, humidity, moisture, dryness, wetness, rain, snow, hail, sleet, frost, dew, fog, mist, haze, smog, smoke, fire, flame, spark, ember, coal, wood, gas, oil, fuel, energy, power, electricity, magnetism, radiation, light, sound, wave, frequency, pitch, tone, note, chord, harmony, melody, rhythm, beat, tempo, pace, speed, velocity, acceleration, force, strength, pressure, tension, stress, strain, load, burden, weight, mass, matter, substance, material, stuff, thing, object, item, article, piece, part, component, element, factor, ingredient, constituent, feature, characteristic, property, attribute, quality, trait, aspect, dimension, facet, side, angle, perspective, view, outlook, standpoint, position, stance, attitude, opinion, belief, conviction, faith, trust, confidence, assurance, certainty, certainty, sureness, conviction, belief, faith, trust, confidence, assurance, certainty, sureness, conviction]

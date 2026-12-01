@@ -1,0 +1,74 @@
+# Cache files
+cache/
+audio_cache/
+image_cache/
+tools/
+bin/
+
+# Log files
+logs/
+*.log
+*.log.*
+
+# Lock files
+*.lock
+
+# Runtime state
+runtime/
+sessions/
+pending_messages/
+terminal-sessions/
+tui-pending-inputs/
+tui-widgets/
+source-checks/
+pairing/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.dispatch.lock
+*.init.lock
+*.quarantine.lock
+*.fts_rebuild.lock
+
+# Telemetry
+telemetry/
+
+# Plugin checks
+plugin-update-checks/
+
+# Kanban database
+kanban.db*
+projects.db
+
+# Response store
+response_store.db*
+
+# Runs
+runs_idempotency.db*
+
+# Spawn ledger
+spawn-ledger.json*
+
+# Gateway
+gateway.pid
+gateway.lock
+gateway-starts.log
+gatewat*
+
+# Pastes
+pastes/
+
+# State
+state.db*
+
+# Models cache
+models_dev_cache.*
+
+# Process state
+processes.json*
+
+# Other
+*.pyc
+__pycache__/
